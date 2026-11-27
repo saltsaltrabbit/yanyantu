@@ -1473,7 +1473,7 @@ P.portal=function(){
 
 P.project=function(){return pwrap('灯塔计划','proj','<div style="display:flex;gap:20px;align-items:flex-start"><div class="card" style="border-radius:0;flex:1"><h3 style="font-size:22px">项目信息</h3><table class="info-table"><tr><td>项目编号</td><td><span>LH-1978</span></td></tr><tr><td>立项时间</td><td>2021年6月</td></tr><tr><td>伦理审查编号</td><td>EC-2022-<span>0047</span></td></tr><tr><td>首席科学家</td><td>苏晚</td></tr><tr><td>核心开发</td><td><span>林深</span></td></tr><tr><td>技术顾问</td><td><span>何铭</span>（外部派驻）</td></tr></table></div><div class="card" style="border-radius:0;flex:3"><h3 style="font-size:22px">研究目标</h3><p style="font-size:16px;margin-bottom:12px">灯塔计划旨在开发一套完整的全感官记忆操作系统——记忆外化接口（Memory Externalization Interface, MEI）。该系统通过非侵入式神经信号采集与编码技术，实现人类情景记忆的数字化存储、检索与重建。</p><div style="font-size:16px;line-height:1.9;margin-bottom:12px"><p style="margin-bottom:8px"><strong>一、读取模块</strong><br>通过非侵入式神经接口扫描海马体及新皮层中的记忆痕迹，将神经活动模式转化为可处理的数字信号。</p><p style="margin-bottom:8px"><strong>二、存储模块</strong><br>将记忆编码为多维数据结构——"记忆图谱"（Memory Map），完整包含视觉、听觉、触觉及情绪维度信息。</p><p style="margin-bottom:8px"><strong>三、回写模块（实验性阶段，尚未完成验证）</strong><br>将记忆图谱反向编码为神经信号并重新写入大脑。理论上具备以下能力：<br>· 恢复已丢失的记忆（如阿尔茨海默症相关记忆损伤）<br>· 调控创伤记忆的情绪强度（如PTSD干预）<br>· 生成未曾实际经历的记忆内容</p></div><div class="alert-r" style="margin-bottom:12px"><strong><span style="color:#FF0000">⚠ 核心风险提示</span>：</strong>当被写入的记忆在完整性与生动性上达到特定阈值时，受试者的大脑将无法区分其与真实经历。该现象被称为"<span class="blink-text" style="color:#002FA7;cursor:pointer" onclick="showKleinCover()">克莱因态</span>"——受试者可能在虚构的记忆迷宫中丧失对现实基准的判断能力。</div><p style="font-size:16px"><strong>潜在应用领域：</strong>阿尔茨海默症记忆保存 · PTSD创伤记忆干预 · 神经退行性疾病辅助诊断</p></div></div><p class="dim" style="font-size:14px">附件：[项目白皮书 v2.3.pdf] · [阶段性报告_2023Q2.pdf] —— 需要密码</p>');};
 
-P.team=function(){return pwrap('研究团队','team','<div class="card" style="border-radius:0"><h3>苏晚 | 首席科学家</h3><p class="dim" style="font-size:17px">认知神经科学博士（约翰霍普金斯大学）<br>曾任大学记忆研究中心副主任<br>研究方向：情景记忆的神经编码机制<br>Email: suwan@hippocampus-lab.org</p></div><div class="card" style="border-radius:0"><h3>林深 | 高级研究员</h3><p class="dim" style="font-size:17px">计算神经科学博士 · MEI系统架构设计者<br>研究方向：神经信号的数字化建模<br>Email: linshen@hippocampus-lab.org<br><a onclick="nav(\'log-login\')">访问研究日志 →</a></p></div><div class="card" style="border-radius:0"><h3>何铭 | 技术顾问</h3><p class="dim" style="font-size:17px">生物医学工程博士<br><span>外部科技公司派驻</span><br>研究方向：神经接口硬件开发<br>Email: heming@external-tech.com</p></div>');};
+P.team=function(){return pwrap('研究团队','team','<div class="card" style="border-radius:0"><h3>苏晚 | 首席科学家</h3><p class="dim" style="font-size:17px">认知神经科学博士（约翰霍普金斯大学）<br>曾任大学记忆研究中心副主任<br>研究方向：情景记忆的神经编码机制<br>Email: suwan@hippocampus-lab.org</p></div><div class="card" style="border-radius:0"><h3>林深 | 高级研究员</h3><p class="dim" style="font-size:17px">计算神经科学博士 · MEI系统架构设计者<br>研究方向：神经信号的数字化建模<br>Email: linshen@hippocampus-lab.org<br><a onclick="nav(\'log-login\')">访问研究日志 →</a></p></div><div class="card" style="border-radius:0"><h3>何铭 | 技术顾问</h3><p class="dim" style="font-size:17px">生物医学工程博士<br><span>AAA科技公司派驻</span><br>研究方向：神经接口硬件开发<br>Email: heming@AAA-tech.com</p></div>');};
 
 // LOG PAGES
 P['log-login']=function(){return'<div class="center-box"><div style="background:#fff;border:1px solid #e0e0e0;border-radius:0;padding:40px 48px;max-width:420px;width:100%;box-shadow:0 2px 12px rgba(0,0,0,0.08);text-align:center"><div style="margin-bottom:24px"><div style="font-size:24px;font-weight:700;color:#1b3a6b;margin-bottom:4px">研究日志平台</div><p class="dim" style="font-size:14px">请登录以访问林深的研究笔记</p></div><input type="text" id="in-log" placeholder="输入访问密码" style="margin-bottom:16px" onkeydown="if(event.key===\'Enter\')ckLog()"><button onclick="ckLog()" style="width:100%;margin-bottom:8px">登录</button><p id="er-log" class="error" style="display:none;margin-bottom:8px">✗ 密码错误</p><p class="dim" style="font-size:13px;margin-bottom:16px">什么时候你开始怀疑这个世界是假的？——冈岛二人</p><hr class="sep" style="margin:16px 0"><a onclick="nav(\'portal\')" style="color:#888;font-size:13px;cursor:pointer">← 返回门户</a></div></div>';};
@@ -1684,7 +1684,7 @@ P['log-archive']=function(){
 
 P['archive-1']=function(){return logpg('7月22日','苏晚的生日','2023','       今天是苏晚的生日，她不喜欢过生日，但还是被我们硬拉去吃了火锅。她今年34了，比我大5岁。饭桌上她说自己29岁那年是人生的转折点，那一年她决定离开教职，全职投入记忆研究。我后来算了算，29岁就是2018年，我们认识的那一年。那年9月7号在厦门的一个学术会议上第一次见她，那时候我还没毕业，她已经是享誉学界的重要学者了。我就静静坐在第三排听她讲海马体可塑性。\n\n       今年生日我送了她一本安德森的《突触可塑性》。扉页上我写了一段话，不在这里写了，反正她看完笑了一下，然后把书放进了包里，没多说什么。大概她拿回去珍藏了哈哈。','log-archive');};
 
-P['archive-2']=function(){return logpg('6月30日','MEI读取成功','2023','       第一次成功读取了完整的情景记忆，是一只实验鼠在迷宫中找到食物的记忆片段。数据回传之后，我们在它的记忆图谱里发现了一种之前没预料到的结构。图谱中总有一些元素会反复出现，周围的其他记忆元素都围绕它组织。我暂时把它命名为“锚点”。\n\n       如果人类记忆也有类似的结构，那大概就是那种你无论如何都不会完全忘记的东西。一个数字，一个日期，一个画面，平时不一定会想起来，但它一直在那里。\n\n       我的锚点都有什么啊？可能是1978。我也说不上来为什么，可能因为灯塔1978年建成吧。有时设临时密码的时候也下意识打这串数字，挺有意思的。','log-archive');};
+P['archive-2']=function(){return logpg('6月30日','MEI读取成功','2023','       第一次成功读取了完整的情景记忆，是一只实验鼠在迷宫中找到食物的记忆片段。数据回传之后，我们在它的记忆图谱里发现了一种之前没预料到的结构。图谱中总有一些元素会反复出现，周围的其他记忆元素都围绕它组织。我暂时把它命名为“锚点”。\n\n       如果人类记忆也有类似的结构，那大概就是那种你无论如何都不会完全忘记的东西。一个数字，一个日期，一个画面，平时不一定会想起来，但它一直存在。\n\n       我的锚点都有什么啊？可能是1978。我也说不上来为什么，可能因为灯塔1978年建成吧。有时设临时密码的时候也下意识打这串数字，挺有意思的。','log-archive');};
 
 // MAIL PAGES
 P['mail-login']=function(){
@@ -1762,22 +1762,20 @@ P['mail-0901']=function(){return mailDetail('欢迎加入海马生命科学研�
     '平台地址：内部访问<br>用户名：linshen<br>初始密码：'+
     '<span class="redacted" onclick="this.textContent=\'初始密码已被修改\'; this.classList.remove(\'redacted\'); this.style.cursor=\'default\'; this.style.color=\'#888\';">LH1978lin</span>'+
   '</p>'+
-  '<p>苏晚</p>'
+  '<p>系统管理员</p>'
 );};
 
 P['mail-0907']=function(){return mailDetail('五年前的今天','苏晚','2023年9月7日 20:30',
-  '<p>五年前的今天，厦门。</p>'+
-  '<p>你在第三排，我在讲台上。</p>'+
-  '<p>你问了一个关于海马体CA3区域的问题，我当时想——这个人问的问题真刁钻。</p>'+
-  '<p>后来你告诉我，你是故意问那个问题的。为了让我记住你。</p>'+
-  '<p>你成功了。</p>'+
-  '<p>五年了。谢谢你还在。</p>'+
+  '<p>你还记得五年前的今天那场厦门的学术会议吗？那是我们第一次见面。</p>'+
+  '<p>我记得你坐在第三排，问了一个关于海马体CA3区域的问题，我当时想，这个人问的问题可真刁钻。</p>'+
+  '<p>后来你告诉我，你是为了让我记住你故意问出那么刁钻的问题的。不过你确实也成功了，那之后很长一段时间，只要做到涉及海马体CA3区域的课题，我都会想起当时你在台下专注炽热的目光。</p>'+
+  '<p>已经过去五年了，谢谢你还在我身边，带我逐渐重新找回了自我。</p>'+
   '<p>苏晚</p>'
 );};
 
 P['mail-1012']=function(){
   var bodyHtml = '<p>你动作真快，已经下单了。</p>'+
-    '<p>那本书我是在博士期间读的。当时只当它是一个有趣的科幻设定，没多想。但现在不一样了，我在开发一个真的可能模糊现实与虚拟边界的系统，再回头看那个故事，感觉全变了。书里最让我不安的不是技术本身，而是主角到最后都无法确定自己有没有出来。他一直以为的<span id="word-exit" class="shake-word">出口</span>，可能只是壶的另一个<span id="word-entry" class="shake-word">入口</span>。</p>'+
+    '<p>那本书我是在博士期间读的。当时我只当它是一个有趣的科幻设定，并没多想。但现在不一样了，我在开发一个真的可能模糊现实与虚拟边界的系统。书里最让我不安的是，直至故事结尾主角都无法确定自己有没有真的走出游戏系统。他一直以为的<span id="word-exit" class="shake-word">出口</span>，可能只是壶的另一个<span id="word-entry" class="shake-word">入口</span>。</p>'+
     '<p>我有时候会想，我们会不会也在做同样的事。</p>'+
     '<p>这个念头挥之不去。深夜确实不适合想这些，但最近我越来越分不清这个念头是过度担忧，还是某种我们还没意识到的直觉。</p>'+
     '<p>算了。明天实验室见。</p><p>苏晚</p>';
@@ -1797,7 +1795,7 @@ P['mail-1030']=function(){return mailDetail('关于实验#089','苏晚','2023年
   '<p>林深，</p>'+
   '<p>我今天查看了何铭新提交的实验#089方案。那不是记忆恢复实验，跟我们之前讨论过的方向完全不同。</p>'+
   '<p>方案里写明，要向受试者（你）的记忆图谱中写入一段全新的、虚构的记忆。内容是：“我自愿同意参与灯塔计划扩展研究，包括但不限于深度记忆回写测试。我理解并接受所有潜在风险。”如果这段记忆写入成功，你就真的会“记得”你同意过。从法律上、从伦理上，他们就可以对你做任何事，因为你已经“知情”且“自愿”了。</p>'+
-  '<p>我们得有个计划。这封邮件不够安全，不能多写。来我办公室，我们当面说。</p>'+
+  '<p>我们得有个计划。这封邮件不够安全，不能多写。你晚些时候来我办公室，我们当面说。</p>'+
   '<p>苏晚</p>'+
   '<hr class="sep">'+
   '<p class="hidden-source" onclick="this.classList.add(\'revealed\')" style="font-size:12px">&lt;!-- 板块ID: lighthouse_suwan_20180907 --&gt;</p>'
@@ -1815,11 +1813,11 @@ P['mail-1103-d']=function(){return mailDetail('🔒 加密邮件','苏晚','2023
 
 P['mail-1103']=function(){return mailDetail('[重要] 请读','苏晚','2023年11月3日 15:47',
   '<p>林深，</p>'+
-  '<p>我在实验#089回写协议的执行序列里插入了一个阻断指令。指令触发后，系统会尽快在写入过程中锁定核心记忆区，阻止后续数据继续写入。它生效了。何铭提交的完整回写内容只写进了大约三成，剩下七成被拦在了外面。</p>'+
+  '<p>我在实验#089回写协议的执行序列里插入了一个阻断指令。指令触发后，系统会尽快在写入过程中锁定核心记忆区，阻止后续数据继续写入。幸运的是它生效了，何铭提交的完整回写内容只写进了大约三成，剩下七成被拦在了外面。</p>'+
   '<p>同时我已经把实验#089终版方案、何铭的通讯记录、以及资助方的真实身份等信息打包加密，上传到了内部论坛的一个隐藏板块，访问校验码是我的生日。拿到数据之后，由你来决定下一步。</p>'+
   '<p>我不确定你读到这封邮件的时候还记不记得我们之间的事。30%的回写可能已经覆盖了一些东西。如果你感到困惑、怀疑、不确定，那是正常的。</p>'+
-  '<p>相信你的直觉。记忆可以被修改，直觉不能。</p>'+
-  '<p>如果一切顺利，我们很快会再见。<br>如果不顺利，很高兴认识你，林深。这五年是值得的。</p>'+
+  '<p>相信你的直觉。记忆可以被修改，但深层直觉永远不会的。</p>'+
+  '<p>如果一切顺利，我们很快会重新见面。<br>如果不顺利，很高兴认识你，林深，这五年是值得的。</p>'+
   '<p>苏晚</p>'
 );};
 
